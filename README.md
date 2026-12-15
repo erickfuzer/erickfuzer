@@ -30,6 +30,7 @@ Me irritei com o VS Code, e a minha implicância com tudo que é Electron fez o 
 
 | Projeto | Descrição | Link |
 |---|---|---|
+| [FloatDock](https://github.com/erickfuzer/FloatDock) | Transforma a barra de tarefas do Windows 11 em uma dock flutuante | [Instalar ↗️](https://github.com/erickfuzer/FloatDock#como-usar) |
 | [Vega](https://github.com/erickfuzer/Vega) | Instala o Windows limpo, sem o bloat de fábrica | [Testar ↗️](https://erickfuzer.github.io/Vega/) |
 | [Controle do Ar](https://github.com/erickfuzer/ControleDoAr) | Controla o ar-condicionado Samsung pela bandeja do Windows | [Compilar ↗️](https://github.com/erickfuzer/ControleDoAr#como-compilar) |
 | [Gerador de Paletas](https://github.com/erickfuzer/GeradorDePaletas) | Gera paletas de 5 cores, com travas e exportação em PNG e CSS | [Testar ↗️](https://erickfuzer.github.io/GeradorDePaletas/) |
@@ -51,4 +52,4 @@ Me irritei com o VS Code, e a minha implicância com tudo que é Electron fez o 
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php" alt="HTML, CSS, JavaScript, Bootstrap e PHP" />
 </p>
 
-É o que eu estudo e sei de verdade. O Rust e o C# dos projetos acima ficam por conta de café e Claude.
+É o que eu estudo e sei de verdade. O Rust, o C# e o C++ dos projetos acima ficam por conta de café e Claude.
