@@ -20,11 +20,11 @@ A web eu aprendo no curso, mas os projetos de verdade acabam saindo em outras li
 
 ### Projeto em destaque
 
-<a href="https://erickfuzer.github.io/Sirius/"><img src="https://erickfuzer.github.io/Sirius/social-preview.png" alt="Sirius, a IDE que sai da frente do seu código: janela com um arquivo PHP aberto, no tema grafite" width="100%"></a>
+<a href="https://erickfuzer.github.io/Aurora/"><img src="https://erickfuzer.github.io/Aurora/social-preview.png" alt="Aurora, a IDE que sai da frente do seu código: janela com um arquivo PHP aberto, no tema grafite" width="100%"></a>
 
-Me irritei com o VS Code, e a minha implicância com tudo que é Electron fez o resto. A **[Sirius](https://erickfuzer.github.io/Sirius/)** é uma IDE nativa para Windows, com terminal, Git, autocompletar e depuração de PHP.
+Me irritei com o VS Code, e a minha implicância com tudo que é Electron fez o resto. A **[Aurora](https://erickfuzer.github.io/Aurora/)** é uma IDE nativa para Linux, escrita em Rust e WGPU, com terminal, Git, autocompletar e depuração de PHP.
 
-[Site ↗️](https://erickfuzer.github.io/Sirius/) · [Baixar ↗️](https://github.com/erickfuzer/Sirius/releases/latest) · [Código ↗️](https://github.com/erickfuzer/Sirius)
+[Site ↗️](https://erickfuzer.github.io/Aurora/) · [Baixar ↗️](https://github.com/erickfuzer/Aurora/releases/latest) · [Código ↗️](https://github.com/erickfuzer/Aurora)
 
 ### Outros projetos
 
